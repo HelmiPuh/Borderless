@@ -9,8 +9,6 @@ Turn any windowed program into a borderless window — from a list or with a glo
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-171d25?style=flat-square&logo=windows&logoColor=66c0f4)
 ![Python](https://img.shields.io/badge/python-3.9%2B-171d25?style=flat-square&logo=python&logoColor=66c0f4)
 ![Qt](https://img.shields.io/badge/PySide6-Qt%206-171d25?style=flat-square&logo=qt&logoColor=66c0f4)
-
-
 </div>
 
 <br>
