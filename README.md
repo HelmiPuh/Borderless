@@ -42,14 +42,6 @@ pythonw main.py
 
 The settings are stored in `%APPDATA%\Borderless\config.json`. To exit, use the tray icon menu.
 
-## Build an exe
-
-```
-build.bat
-```
-
-The result is `dist\Borderless.exe`.
-
 ## Notes
 
 - For windows of programs running as administrator, run Borderless as administrator too. Windows blocks changes to elevated windows and keyboard interception over them otherwise.
@@ -100,14 +92,6 @@ pythonw main.py
 **По сочетанию.** Нажать на поле сочетания, зажать клавиши, отпустить. Закрыть окно — программа остаётся в трее. Вывести нужное окно на передний план и нажать сочетание.
 
 Настройки хранятся в `%APPDATA%\Borderless\config.json`. Выход — через меню значка в трее.
-
-### Сборка exe
-
-```
-build.bat
-```
-
-Результат: `dist\Borderless.exe`.
 
 ### Примечания
 
